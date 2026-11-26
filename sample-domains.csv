@@ -1,0 +1,8 @@
+domain,notes
+google.com,search
+github.com,code
+example.com,iana reserved
+not-a-real-domain-zzz.test,should fail DNS
+https://stackoverflow.com/questions,url style
+bad domain!!,invalid format
+cloudflare.com,cdn

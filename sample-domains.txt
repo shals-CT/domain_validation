@@ -1,0 +1,8 @@
+# Sample domain list for Domain Validity
+google.com
+github.com
+example.com
+this-domain-definitely-does-not-exist-xyz123.invalid
+not a domain
+https://www.wikipedia.org/wiki/Main_Page
+microsoft.com
